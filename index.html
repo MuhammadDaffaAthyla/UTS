@@ -1,0 +1,254 @@
+<!DOCTYPE html> 
+ <html lang="id">    
+ <head> 
+     <meta charset="UTF-8"> 
+     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Diamondshell Organizer</title> 
+    <link rel="stylesheet" href="style.css"> 
+ </head> 
+   
+ <body> 
+
+     <!-- NAVBAR --> 
+     <header id="navbar"> 
+    <header id="navbar"> 
+   
+        <div class="navbar-container"> 
+   
+ 
+   
+     <!-- Menu navigasi tengah --> 
+     <nav class="navbar-menu">                 
+     <a href="#hero"      class="menu-link">Beranda</a> 
+     <a href="#program"   class="menu-link">Daftar</a> 
+     <a href="#berita"    class="menu-link">Paket</a> 
+     <a href="#sambutan"  class="menu-link">Testimoni</a> 
+     <a href="#footer"    class="menu-link">Kontak</a> 
+     </nav> 
+    
+      <!-- Tombol kanan --> 
+    <button id="dark-toggle" class="tombol-dark">                  
+    🌙 Dark Mode 
+    </button> 
+   
+        </div> 
+        </header> 
+
+    </header> 
+
+  
+     <!-- HERO SECTION --> 
+     <section id="hero"> 
+     <section id="hero"> 
+  
+     <div class="hero-overlay"> 
+     <div class="hero-konten"> 
+  
+     <p class="hero-label">Selamat Datang di</p> 
+   
+        <h1 class="hero-judul"> 
+         Diamondshell Organizer
+        </h1> 
+  
+         <p class="hero-sub"> 
+         Kami menyediakan pelayanan terbaik untuk event anda
+         </p> 
+   
+        <div class="hero-tombol-grup"> 
+         <a href="#program" class="tombol-utama"> 
+             Jelajahi Paket Event 
+         </a> 
+         <a href="#sambutan" class="tombol-outline"> 
+             Hubungin Operator 
+         </a> 
+         </div> 
+   
+     </div> 
+         </div> 
+   
+     </section>
+     
+     </section> 
+    
+  
+     <!-- PROGRAM STUDI --> 
+     <section id="program"> 
+     <section id="program"> 
+   
+     <div class="section-wrapper"> 
+   
+     <div class="section-header"> 
+     <h2 class="section-judul">Pilihan Paket</h2> 
+     <p class="section-sub"> 
+         Diamondshell menyediakan beberapa paket untuk berbagai pilihan jenis event yang anda inginkan. 
+         </p> 
+         </div> 
+   
+     <div class="program-grid"> 
+   
+     <div class="program-kartu"> 
+     <div class="kartu-ikon">🤵👰</div> 
+     <h3 class="kartu-judul">Wedding Organizer</h3> 
+     <p class="kartu-deskripsi"> 
+      Sebuah layanan profesional yang membantu pasangan merencanakan, 
+      mengelola, dan melaksanakan hari pernikahan mereka, 
+      memastikan semua acara berjalan lancar dari awal hingga akhir.
+     </p> 
+     
+     </div> 
+   
+     <div class="program-kartu unggulan"> 
+     <div class="kartu-ikon">💼🏢</div> 
+     <h3 class="kartu-judul">Corporate Events (S2/S3)</h3> 
+     <p class="kartu-deskripsi"> 
+         Pertemuan terencana yang disponsori oleh perusahaan untuk karyawan, klien, 
+         atau pemangku kepentingan guna memfasilitasi jejaring, membangun budaya perusahaan, 
+         dan mendorong pencapaian tujuan bisnis.
+     </p> 
+     
+        </div> 
+  
+     <div class="program-kartu"> 
+     <div class="kartu-ikon">🎉</div> 
+     <h3 class="kartu-judul">Hiburan</h3> 
+     <p class="kartu-deskripsi"> 
+         Ahli dalam melayankan hal seperti konser, festival dan pertenjukan seni 
+         </p> 
+     
+         </div> 
+   
+         </div> 
+         </div> 
+   
+     </section> 
+     </section> 
+
+     <!-- FORM PENDAFTARAN -->
+<section id="form">
+    <div class="section-wrapper">
+
+        <div class="section-header">
+            <h2 class="section-judul">Pendaftaran Event</h2>
+        </div>
+
+        <form id="formDaftar" class="form-box">
+
+            <input type="text" id="nama" placeholder="Nama Lengkap"required>
+            <small id="errNama"></small>
+
+            <input type="email" id="email" placeholder="Email"required>
+            <small id="errEmail"></small>
+
+            <input type="number" id="hp" placeholder="No HP"required min="1">
+            <small id="errHp"></small>
+
+            <select id="paketSelect"required>
+                <option value="">Pilih Paket</option>
+                <option>MICE</option>
+                <option>Brand Activation</option>
+                <option>Wedding</option>
+                <option>Musik & Hiburan</option>
+            </select>
+            <small id="errPaket"></small>
+
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="L"> Laki-laki</label>
+                <label><input type="radio" name="gender" value="P"> Perempuan</label>
+            </div>
+            <small id="errGender"></small>
+
+            <button type="submit" class="tombol-utama">Daftar</button>
+
+            <input type="text" id="inputEvent" placeholder="Tambah Event">
+<button onclick="tambahData()">Tambah</button>
+
+<div id="listdata" class="program-grid"></div>
+
+        </form>
+
+    </div>
+</section>
+   
+    <!-- TESTIMONI -->
+<section id="testimoni">
+    <div class="section-wrapper">
+
+        <div class="section-header">
+            <h2 class="section-judul">Customer Review</h2>
+        </div>
+
+        <div class="program-grid">
+
+            <div class="pilihan-kartu">
+                <p>"Pelayanannya sangat bagus!"</p>
+                <h4>- Shine Music Corp</h4>
+            </div>
+
+            <div class="pilihan-kartu">
+                <p>"Tempatnya bagus sekali! sesuai dengan apa yang di inginkan"</p>
+                <h4>- Andi & Riska </h4>
+            </div>
+
+            <div class="pilihan-kartu">
+                <p>"Website Organizer paling terbaik!"</p>
+                <h4>- Ahmad & Fitri </h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+      
+         </div> 
+         </article> 
+  
+        </div> 
+         </div> 
+   
+     </section> 
+     </section> 
+   
+     
+   
+     <!--FOOTER-->
+    <footer id="footer">
+    <div class="footer-container">
+
+
+    <div class="footer-kolom">
+    <div class="footer-logo"> Diamondshell Organizer  </div>
+        </p>
+        <p class="footer-alamat">
+         Jl. Kapten Ali No.22, Medan
+         Kantor Diamondshell
+         Medan, Sumatera Utara 20216
+        </p>
+        </div>
+
+    <div class="footer-kolom">
+    <h4 class="footer-judul-kolom">Kontak</h4>
+    <p class="footer-link">📞 080179 </p>
+    <p class="footer-link">🌐 Diamondshell Organizer.ac.id</p>
+        </div>
+
+    <div class="footer-kolom">
+    <h4 class="footer-judul-kolom">Sosial Media</h4>
+    <a href="#" class="footer-link">📱 Facebook Diamondshell Organizer</a>
+    <a href="#" class="footer-link">📱 Instagram Diamondshell Organizer</a>
+    <a href="#" class="footer-link">📱 YouTube Diamondshell Organizer</a>
+    <a href="#" class="footer-link">📱 Twitter Diamondshell Organizer</a>
+
+        </div>
+
+        </div>
+
+        <div class="footer-bawah">
+        <p>© 2026 Diamondshell Organizer.</p>
+         </div>
+
+        </footer>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
